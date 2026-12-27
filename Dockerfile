@@ -13,3 +13,5 @@ COPY . .
 
 # Build from source
 RUN python3 -m pip install . --break-system-packages
+
+RUn echo 1
